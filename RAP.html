@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div style="text-align: center;">
+
+        <h1>Rapunzel</h1>
+
+<br><br>
+        <button onclick="videoOff()">Stop</button>
+
+        <img id="video" src="Rap.gif" alt="">
+
+        <button onclick="videoOn()">Start</button>
+        <br><br>
+
+    </div>
+
+    <script>
+        function videoOn() {
+            document.getElementById("video").src = "Rap.gif";
+        };
+
+        function videoOff() {
+            document.getElementById("video").src = "Rap.png";
+        };
+
+</script>
+
+</body>
+
+</html>
